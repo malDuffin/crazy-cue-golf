@@ -3,6 +3,8 @@
 Low-poly tabletop golf. Cue, club, or trebuchet. Stroke play and Trick Chain.
 40 holes across Easy, Medium, Hard, and Expert. Star every sink.
 
+First prototype video (26 August 2026): [watch on X](https://x.com/FaceForGames/status/2092709310069366923)
+
 Inspired by [Crazy Cue Golf on Face For Games](https://www.faceforgames.com). Built with React Three Fiber, Box3D, and Liquid Glass UI.
 
 Face For Games card copy: wild mini-golf on a tabletop course full of windmills, loops and ramps. Pick a pool cue (the default), a golf club for a lofted shot, or an Angry Birds-style catapult to lob the ball over obstacles. The site lists hand tracking as the intended input. This repository currently plays with mouse or touch by default; webcam tracking is optional.
